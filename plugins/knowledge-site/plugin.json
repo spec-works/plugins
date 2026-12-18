@@ -1,0 +1,17 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "knowledge-site",
+  "version": "0.1.0",
+  "description": "Create, extend, curate, and validate semantic-HTML knowledge bundles.",
+  "author": {
+    "name": "Darrel Miller",
+    "url": "https://github.com/darrelmiller"
+  },
+  "repository": "https://github.com/spec-works/KnowledgeSite",
+  "keywords": [
+    "knowledge-bundle",
+    "html",
+    "semantic-html",
+    "knowledge-management"
+  ]
+}
