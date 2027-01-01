@@ -17,6 +17,7 @@ Extend the power of your AI coding assistant with skills, MCP servers, and other
 | [repoyak](plugins/repoyak/) | Skill | Create and manage repository-backed A2A agents with RepoYak |
 | [markmyword](plugins/markmyword/) | Skill | Bidirectional Markdown ↔ Word (.docx) conversion |
 | [markmydeck](plugins/markmydeck/) | Skill | Markdown → PowerPoint (.pptx) conversion |
+| [knowledge-site](plugins/knowledge-site/) | Skill | Create, extend, curate, and validate semantic-HTML knowledge bundles |
 
 ## How It Works
 
@@ -37,6 +38,7 @@ Plugin content is managed through the source part repos:
 - [MarkMyDeck](https://github.com/spec-works/MarkMyDeck) — PowerPoint conversion skill
 - [A2A-Ask](https://github.com/spec-works/A2A-Ask) — A2A agent interaction skill
 - [RepoYak](https://github.com/spec-works/RepoYak) — Repository-backed agents, host management, and AI Catalog discovery
+- [KnowledgeSite](https://github.com/spec-works/KnowledgeSite) — Semantic-HTML knowledge bundle skill
 
 To contribute, submit PRs to the appropriate source repo. Changes are published here as part of that project's release process.
 
