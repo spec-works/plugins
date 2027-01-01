@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "reporfc",
+  "version": "0.1.0",
+  "description": "Install and operate a repository-local RFC lifecycle with immutable publications, a mutable HTML registry, and validation.",
+  "author": {
+    "name": "Darrel Miller",
+    "url": "https://github.com/darrelmiller"
+  },
+  "repository": "https://github.com/spec-works/RepoRFC",
+  "keywords": [
+    "rfc",
+    "specifications",
+    "adr",
+    "governance",
+    "documentation"
+  ]
+}
